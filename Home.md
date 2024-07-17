@@ -2,6 +2,6 @@
 
 ## INSTALACION
 
-[instalacion](Instrucciones de instalación)
+[Instalacion](Instrucciones de instalación)
 
 
