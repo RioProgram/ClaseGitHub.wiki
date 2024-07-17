@@ -2,7 +2,7 @@
 
 ## Instalacion
 
-[Instalacion](Instalacion Pasos)
+[Instalacion](Instalacion)
 
 
 
